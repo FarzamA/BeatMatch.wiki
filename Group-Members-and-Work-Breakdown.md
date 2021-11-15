@@ -5,7 +5,7 @@ Alberto Young, Elliot Wilson, Farzam Ahmad, Zeki Kural
 * Farzam - Build Backend User Auth
 * Zeki - Research
 ## Day 1
-* Alberto - Build User Auth Frontend Page
+* Alberto - Build User Auth Frontend View
 * Elliot - Build User Profile View
 * Farzam - Build Questions & Playlists Table Models & Functionality 
 * Zeki - Integrate Spotify API
