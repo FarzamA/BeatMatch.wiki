@@ -1,6 +1,6 @@
 ## Core Functionality
 
-* Users are given a series of fun questions/tasks. Our backend uses the results of these questions to generate a playlist . We accomplish this by comparing the results against a database of Spotify song data (with fields like "loudness", "danceability", etc.).
+* Users are given a series of fun questions/tasks. We save the results and use them to generate a custom playlist.
 
 * Once the playlists are generated, uses can save them to their profile (and delete any songs they don't want). If you mark a playlist as "Public", it is viewable by anyone. "Private" playlists are viewable only by people you follow. If you enjoy someone else's playlist, you can copy it to your profile, too.
 
