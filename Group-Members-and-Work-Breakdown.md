@@ -11,16 +11,16 @@ Alberto Young, Elliot Wilson, Farzam Ahmad, Zeki Kural
 * Zeki - Integrate Spotify API
 ## Day 2
 * Alberto - Build User Input Form/Questionnaire 
-* Elliot - Build User Input Form/Questionnaire 
+* Elliot - Build Playlist View
 * Farzam - Build User Related Backend Functionality
 * Zeki - Integrate Kaggle API
 ## Day 3
 * Alberto - Build User Input Form/Questionnaire
 * Elliot - Build User Input Form/Questionnaire 
 * Farzam - Setup/Test Song Playlist Generation Feature
-* Zeki -
+* Zeki - Support any frontend needs
 ## Day 4
-* Alberto -
-* Elliot -
-* Farzam -
-* Zeki -
+* Alberto - Styling
+* Elliot - Styling
+* Farzam - Styling
+* Zeki - Styling
